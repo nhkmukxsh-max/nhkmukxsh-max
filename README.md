@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Mukesh Singh Parihar 👋
 
-<!--
-**nhkmukxsh-max/nhkmukxsh-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Computer Science & Engineering student (Batch 2030) at **K.R. Mangalam University**, building foundations in **Linux, Bash automation, Python, Git, and REST APIs**, with a planned focus on **Full-Stack Development**.
 
-Here are some ideas to get you started:
+## Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Category | Skills & Tools |
+| :--- | :--- |
+| **OS & Shell** | Linux, WSL Ubuntu, Bash Scripting |
+| **Languages** | Python, Markdown |
+| **Version Control** | Git, GitHub |
+| **APIs & CLI** | REST APIs, `curl`, `jq` |
+
+## Featured Project
+- **[DeveloperPortfolio](https://github.com/nhkmukxsh-max/DeveloperPortfolio)** — Semester 1 capstone showcasing Linux system documentation, Bash scripts (`sysinfo.sh`, `backup.sh`), REST API analysis, and career roadmap.
+
+## Connect With Me
+- **LinkedIn:** [linkedin.com/in/msp007](https://www.linkedin.com/in/msp007/)
+- **Email:** nhkmukxsh@gmail.com
